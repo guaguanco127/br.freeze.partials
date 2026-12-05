@@ -98,7 +98,7 @@ Max For Live brings the power and flexibility of Max to Ableton Live. Max For Li
 
 **Needs Live 12 (Max 9):** the device uses the v8 JavaScript object, which Live 11's Max (8.5 or 8.6) does not have.
 
-1. Make sure you have the Ableton Live Suite installed in your computer. Make sure Ableton is turned off while installing. 
+1. Make sure you have Ableton Live Suite installed on your computer. Make sure Live is closed while installing. 
 
 2. For Macintosh:  
 Go to your user folder  

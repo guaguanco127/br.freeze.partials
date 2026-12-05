@@ -111,16 +111,16 @@ By saving your logic in an abstraction, you can create modules that can be used 
 
 ## <a name="Install"></a>How To Install 
 
-1. Make sure you have Max 9 installed in your computer. And, make sure you are using a Max patch that is inside of a folder.  
+1. Make sure you have Max 9 installed on your computer, and that your Max patch is saved inside a folder.  
 
-2. Copy and paste ALL of the files in this folder inside of the same folder as the Max patch you are using. br.freeze.partials needs all of them:
+2. Copy ALL of the files in this folder into the same folder as the Max patch you are using. br.freeze.partials needs all of them:
    - br.freeze.partials.1.5.maxpat (the abstraction)
    - br.freeze.partials.engine.1.5.maxpat (one side's engine, used twice)
    - br.freeze.partials.voice.1.5.maxpat (one voice)
    - br.freeze.partials.sort.1.5.js (sorts the partials, applies the Threshold and the crossfade)
    - sigmund~.mxo (Mac) and sigmund~.mxe64 (Windows), with sigmund~ LICENSE.txt
 
-3. To use the built-in controls, create a bpatcher object. Then, go inside of its inspector, select "choose" next to "Patcher File" and select the abstraction located within the same folder as your project. Size the bpatcher to 432 x 84 to show all of the controls.
+3. To use the built-in controls, create a bpatcher object. Then, open its Inspector, select "choose" next to "Patcher File" and select the abstraction located within the same folder as your project. Size the bpatcher to 432 x 84 to show all of the controls.
 
 4. Alternatively, create an object with the abstraction's name ([br.freeze.partials.1.5], do not include brackets) and control it through its inlets (see below).
 
